@@ -20,11 +20,22 @@ It uses the **Sign Translation Vulnerability** (MC-265322), the same trick Donut
 [![GitHub Stars](https://img.shields.io/github/stars/Branduzzo/CheckHacks.svg?style=for-the-badge&logo=github)](https://github.com/Branduzzo/CheckHacks/stargazers)
 [![PayPal](https://img.shields.io/badge/paypal-support%20me-00457C.svg?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/branduzzo)
 
-[Features](#-features) • [Detected Mods](#-detected-mods) • [Showcase](#-showcase) • [Commands](#%EF%B8%8F-commands) • [Configuration](#%EF%B8%8F-configuration) • [Web Editor](#%EF%B8%8F-web-editor) • [Support Me](#-support-me)
 
 </div>
 
 ---
+
+
+<div align="center">
+
+<a href="https://realisticnode.com/checkhacks">
+  <img src="https://cdn.modrinth.com/data/cached_images/94313c5b5de5c4a0212182f12b21dabccce159f2.png" alt="Sponsor - RealisticNode" />
+</a>
+
+</div>
+
+
+--- 
 
 ## 🆕 What is new in 1.3.2
 
