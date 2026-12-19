@@ -1,2 +1,7 @@
 target/
 .demo-server/
+
+/dist/
+/.gradle/
+**/.gradle/
+**/build/

@@ -1,0 +1,65 @@
+plugins {
+    id 'fabric-loom' version '1.19.7'
+}
+
+def release = rootProject.file('VERSION').text.trim()
+def minecraftVersion = '1.21.11'
+
+group = 'me.branduzzo'
+version = release
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+}
+
+configurations {
+    embedded
+    implementation.extendsFrom(embedded)
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraftVersion}"
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+    embedded 'org.yaml:snakeyaml:2.4'
+    embedded('org.xerial:sqlite-jdbc:3.45.3.0') { transitive = false }
+}
+
+loom {
+    mixin {
+        useLegacyMixinAp = true
+        defaultRefmapName = 'checkhacks.refmap.json'
+    }
+}
+
+sourceSets.main.java.srcDirs(
+        '../common/src/main/java',
+        '../minecraft/src/main/java',
+        '../minecraft/src/legacy/java',
+        '../minecraft/src/commandsLegacy/java'
+)
+
+processResources {
+    from('../minecraft/src/main/resources')
+    from('../bukkit/src/main/resources') {
+        include 'config.yml', 'checkhacks.yml', 'checklang.yml', 'checkbypass.yml', 'messages/*.yml', 'web/editor.html'
+    }
+    filter { line -> line.replace('@VERSION@', release).replace('@MINECRAFT@', minecraftVersion).replace('@JAVA@', '21') }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
+
+jar {
+    from({ configurations.embedded.collect { zipTree(it) } }) {
+        include 'org/yaml/**', 'org/sqlite/**'
+    }
+    from(rootProject.file('LICENSE'))
+}
+
+remapJar {
+    archiveFileName = "checkhacks-fabric-${release}+mc${minecraftVersion}.jar"
+    destinationDirectory = rootProject.layout.projectDirectory.dir('dist')
+}

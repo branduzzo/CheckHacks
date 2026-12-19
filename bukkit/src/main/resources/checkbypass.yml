@@ -1,0 +1,16 @@
+pack:
+  provider: "url"
+  url: ""
+  lobfile:
+    api-key: ""
+
+auto-check-on-join:
+  enabled: false
+
+command-if-positive:
+  enabled: false
+  command: ""
+
+command-if-negative:
+  enabled: false
+  command: ""

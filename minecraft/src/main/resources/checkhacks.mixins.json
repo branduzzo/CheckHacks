@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.branduzzo.checkhacks.minecraft.mixin",
+  "refmap": "checkhacks.refmap.json",
+  "compatibilityLevel": "JAVA_@JAVA@",
+  "mixins": ["CommandMixin", "ServerMixin", "SignMixin", "ResourcePackMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,25 @@
+prefix: "<gradient:#FFBA00:#03E700>[CheckHacks]</gradient> <gray>"
+language: "en"
+
+web-editor:
+  enabled: true
+  port: 8080
+  host: "localhost"
+  token-expire-minutes: 10
+  avatar-resolution: "auto"
+
+discord:
+  enabled: false
+  webhook-url: "https://discord.com/api/webhooks/CHANGE_ME"
+  embed-color: 16776960
+  use-components-v2: true
+  message: "**Player:** &name&\n**Checked by:** &checker&\n**Reason:** &reason&\n**Hacks checked:** &hacks&\n**Results:**\n&results&"
+
+bedrock:
+  enabled: true
+  prefixes:
+    - "."
+    - "*"
+
+alerts:
+  default-mode: "all"

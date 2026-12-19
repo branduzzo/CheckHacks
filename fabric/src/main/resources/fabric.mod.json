@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "checkhacks",
+  "version": "@VERSION@",
+  "name": "CheckHacks",
+  "description": "Server-side client checks for Minecraft.",
+  "license": "MIT",
+  "environment": "server",
+  "mixins": ["checkhacks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "=@MINECRAFT@",
+    "java": ">=@JAVA@"
+  }
+}

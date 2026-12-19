@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[13,)"
+license="MIT"
+
+[[mods]]
+modId="checkhacks"
+version="@VERSION@"
+displayName="CheckHacks"
+description="Server-side client checks for Minecraft."
+
+[[mixins]]
+config="checkhacks.mixins.json"
+
+[[dependencies.checkhacks]]
+modId="minecraft"
+type="required"
+versionRange="[@MINECRAFT@]"
+ordering="NONE"
+side="SERVER"

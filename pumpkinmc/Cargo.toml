@@ -1,0 +1,12 @@
+[package]
+name = "checkhacks-pumpkinmc"
+version = "1.4.0"
+edition = "2024"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pumpkin-plugin-api = { git = "https://github.com/Pumpkin-MC/Pumpkin.git", rev = "a28e910fbbd97be4f5af2bfc970e016901e1c6e8" }
+serde_yaml = "0.9"
