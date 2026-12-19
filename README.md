@@ -95,6 +95,8 @@ Every mod registers its own translation keys, so a vanilla client and a modded c
 - You can add your own custom mods to detect in `checkhacks.yml`
 - Bedrock players are skipped automatically if their name starts with your prefix like `.` or `*`
 
+[![Watch the video](https://img.youtube.com/vi/aprNxQX-W-Q/maxresdefault.jpg)](https://youtu.be/aprNxQX-W-Q)
+
 ### 👀 Bypass checks
 
 Run `/checkbypass <player>` on a 26.3 or 26.4 Java server with a matching client set to English (US).
@@ -107,6 +109,8 @@ CheckHacks generates `bypass-pack.zip` on startup using a random marker saved fo
 The test pack is optional and is layered over the player's existing server packs. CheckHacks removes its own pack after the check.
 
 Set `auto-check-on-join.enabled` to `true` to run the bypass check after standard join checks. `command-if-positive` and `command-if-negative` each support an `enabled` switch and a `command` with a `%player%` placeholder. Inconclusive checks never run commands.
+
+[![Watch the video](https://img.youtube.com/vi/C1gBC10OCWc/maxresdefault.jpg)](https://youtu.be/C1gBC10OCWc)
 
 ### ⚡ Automation
 
