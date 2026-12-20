@@ -11,6 +11,7 @@ It uses the **Sign Translation Vulnerability** (MC-265322), the same trick Donut
 [![Minecraft](https://img.shields.io/badge/minecraft-1.21.x%20%7C%2026.1%E2%80%9326.4-green.svg?style=for-the-badge)](https://www.minecraft.net/)
 [![Java](https://img.shields.io/badge/java-21%20%7C%2025-red.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![License](https://img.shields.io/badge/license-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Wiki CheckHacks](https://img.shields.io/badge/Documentation-CheckHacks-2ECC71.svg?style=for-the-badge)](https://wiki.branduzzo.it/checkhacks/)
 
 [![GitHub](https://img.shields.io/github/downloads/Branduzzo/CheckHacks/total.svg?style=for-the-badge&logo=github&logoColor=white&label=github&color=00Abfg)](https://github.com/Branduzzo/CheckHacks/releases)
 [![Modrinth](https://img.shields.io/modrinth/dt/B2gBml7j?style=for-the-badge&logo=modrinth&logoColor=white&label=modrinth)](https://modrinth.com/project/B2gBml7j)
